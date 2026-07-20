@@ -1,6 +1,8 @@
 # Medical Insurance Cost Prediction using Multiple Linear Regression
 
 **Assignment 1 – AI/ML**
+**Name:-Vinayak jha **
+**reg:-23MIM10022**
 
 ## Objective
 
